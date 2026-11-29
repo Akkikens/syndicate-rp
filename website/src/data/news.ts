@@ -22,6 +22,32 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-first-week-sales-analyst-estimate",
+    seoTitle: "GTA 6 first-week sales: analyst estimate, unconfirmed",
+    seoDescription: "Alinea Analytics estimates 53 million GTA VI copies and $4.7B in week one. Take-Two hasn't confirmed it; its official figure is $3.79B for day one.",
+    date: "2026-11-29",
+    dateLabel: "November 29, 2026",
+    title: "Rumor Watch: analyst estimates 53 million GTA 6 copies in week one (unconfirmed)",
+    summary:
+      "Alinea Analytics estimates GTA VI sold more than 53 million copies and about $4.7 billion in its first week. It is a third-party estimate; Take-Two and Rockstar haven't confirmed it.",
+    body: [
+      "Rumor Watch: this is an outside estimate, not a company figure. Complex reports that Alinea Analytics, in figures dated November 27, puts GTA VI at more than 53 million copies and roughly $4.7 billion in revenue over its first week.",
+      "The same report gives a platform split from the firm: about 40 million copies on PS5 (75.7%) and about 13 million on Xbox (24.3%). We found only this one outlet carrying the Alinea numbers, so treat them as unverified.",
+      "What is official: Rockstar's November 20 announcement, as relayed in the same report, covers 32.5 million copies sold before release and an estimated $3.79 billion in day-one retail sales through November 19. Neither company has published a first-week figure.",
+      "We will add a new item if Take-Two or Rockstar confirms or contradicts the estimate.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Complex",
+      url: "https://www.complex.com/pop-culture/a/treyalston/gta-vi-first-week-sales-alinea-53-million",
+    },
+    related: [
+      { href: "/news/gta-6-launches-first-day-sales", label: "Day-one sales" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
