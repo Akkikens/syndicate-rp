@@ -22,6 +22,58 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-003-000-fixes",
+    seoTitle: "GTA 6 patch 1.003.000: crash, weather and mission fixes",
+    seoDescription: "Rockstar's second GTA VI patch, 1.003.000, fixes crashes, stuck weather and mission blockers. About 1.18 GB on PS5, 2.34 GB on Xbox, per Push Square.",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    title: "GTA 6 patch 1.003.000 fixes crashes, weather and mission blockers",
+    summary:
+      "Rockstar's second post-launch GTA VI update is rolling out on PS5 and Xbox Series X|S. Push Square lists fixes for crashes, weather, progression blockers and police behavior, and says some reported issues are not addressed.",
+    body: [
+      "Push Square reports that GTA VI update 1.003.000 is live on PS5 on Monday, November 30, 2026, following the 01.002.002 patch we covered last week. The outlet says the update is a round of fine-tuning and bug fixes, based on notes Rockstar published.",
+      "Size and rollout: Push Square gives the download as 1.178 GB on PS5 and 2.34 GB on Xbox Series X|S. The rollout is staged: about a third of PS5 players can download it straight away, another third after roughly three hours and the rest after about six. If you do not see it yet, check again later.",
+      "Fixes listed, as reported: story and optional mission progression problems, including a Catering Truck mission that could appear twice (a reboot is suggested as a workaround); crashes, black-screen hangs and audio sync problems; weather that was stuck or changed too quickly; warping, animation glitches and erratic partner behavior; police and wanted-level issues, including wanted levels applied without witnesses; and vehicle physics, graphical corruption, pop-in, GPS, phone and store problems.",
+      "Caveats: Push Square relays Rockstar's notes and does not independently verify the fixes, and reader comments on whether weather is fixed are mixed anecdotes. It also notes that some player-reported issues, such as drone activity and the passenger audio mix in planes, are not addressed in the notes.",
+      "Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Push Square",
+      url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-ps-plus-premium-cloud-streaming",
+    seoTitle: "GTA 6 now streams on PS5 and PS Portal with PS Plus Premium",
+    seoDescription: "Push Square says GTA VI added PS Plus Premium cloud streaming to PS5 and PS Portal on Nov 24. You still need to buy the game.",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    title: "GTA 6 adds PS Plus Premium cloud streaming for PS5 and PS Portal",
+    summary:
+      "Push Square reports that GTA VI owners with PlayStation Plus Premium can now stream the game to PS5 and PlayStation Portal from Sony's servers, a feature that was not available at launch.",
+    body: [
+      "Push Square reported on Tuesday, November 24, 2026 that GTA VI now supports PlayStation Plus Premium cloud streaming, so owners can stream it from Sony's servers to a PS5 or PlayStation Portal instead of relying on Remote Play.",
+      "What you need: a copy of the PS5 game, a PS Plus Premium membership and a PS5 or Portal to play on. The game is not part of the Premium catalogue, so it still has to be bought. The article does not list internet speed requirements.",
+      "The author says the feature worked well in a test on a PS5 in the UK. Some readers in the comments claim the cloud version streams the base PS5 build rather than the PS5 Pro one; the article does not confirm this, so treat it as unverified.",
+      "Pre-launch reports had suggested Microsoft held exclusive cloud streaming rights. Push Square says that was a misstatement by an Xbox executive, so PlayStation streaming is not blocked.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Push Square",
+      url: "https://www.pushsquare.com/news/2026/11/gta-6-owners-can-now-stream-the-game-to-ps5-ps-portal-with-ps-plus-premium",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",

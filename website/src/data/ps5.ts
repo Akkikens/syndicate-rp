@@ -66,6 +66,10 @@ export const ps5Faq: Faq[] = [
     a: "The PlayStation Store listing doesn't list PS Plus as a requirement for GTA VI, which is single-player. PS Plus is required for online play in GTA Online on GTA V. Check the store listing for the latest terms.",
   },
   {
+    q: "Can I stream GTA 6 on PS5 or PlayStation Portal?",
+    a: "Push Square reported on November 24 that GTA VI supports PS Plus Premium cloud streaming to PS5 and PlayStation Portal. You still need to own the game. Some readers claim the stream uses the base PS5 version, which is unverified.",
+  },
+  {
     q: "Is there cross-play between PS5 and Xbox or PC?",
     a: "GTA VI is single-player, so there is no multiplayer to cross-play, and no GTA VI online mode has been detailed. A PC version hasn't been announced either.",
   },
