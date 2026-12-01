@@ -22,6 +22,33 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-003-000-story-blockers-weather",
+    seoTitle: "GTA 6 patch 1.003.000: story blockers, weather, crashes",
+    seoDescription: "Rockstar's November 30 GTA VI update fixes story-mission blockers, stuck weather, black screens and crashes on PS5 and Xbox. Sizes and rollout inside.",
+    date: "2026-12-01",
+    dateLabel: "December 1, 2026",
+    title: "GTA 6 update 1.003.000 targets story blockers, stuck weather and crashes",
+    summary:
+      "Rockstar's second patch with published notes went out on November 30 for PS5 and Xbox Series X|S. It focuses on progress blockers, weather, black screens and crashes. It doesn't announce a PC version or an online mode.",
+    body: [
+      "Rockstar released a new GTA VI update on Monday, November 30, 2026. Push Square lists it as 1.003.000 on PS5, citing Rockstar's support notes. The Game Haus gives the Xbox-side label as 930.087.001. Naming differs between outlets, so go by the version shown on your console.",
+      "Progress fixes: the notes cover many issues across all chapters that blocked progress, optional missions getting stuck, and story missions failing to become available. Specific items include a Chapter 3 problem that stopped character switching after the mission Missing Tourists, and a Chapter 2 bug where the time of day stopped advancing. Push Square says a reboot resolves the Catering Truck mission appearing twice.",
+      "Stability and visuals: the list includes black-screen lockups, many crashes, missing or out-of-sync audio, stuck weather, wrong framerate on Xbox Series X|S after resuming the game, GPS errors, and a long list of animation, NPC, police, collision and graphical problems. One fix covers the 'unable to autosave' warning showing incorrectly, which is a warning fix rather than a claim about autosave itself. Interest payments on BuckMe balances were also unblocked.",
+      "Size and rollout: Push Square reports about 1.178 GB on PS5 and 2.34 GB on Xbox Series X|S, and describes a staged PS5 rollout: roughly a third of players immediately, another third after about three hours and the rest after about six. The Game Haus confirms the sizes but gives no rollout schedule, so if you can't see the update yet, check again later.",
+      "Still not announced: a PC version and a GTA VI online mode. Reports of a Q1 2027 PC target remain unconfirmed by Rockstar and Take-Two.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Push Square",
+      url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
