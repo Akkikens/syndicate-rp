@@ -22,6 +22,33 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-second-patch-01-003-000",
+    seoTitle: "GTA 6 second patch 01.003.000: story blockers, crashes",
+    seoDescription: "Rockstar's second GTA VI patch, 01.003.000, landed November 30 on PS5 and Xbox Series X|S with fixes for story blockers, crashes, black screens and weather.",
+    date: "2026-12-02",
+    dateLabel: "December 2, 2026",
+    title: "GTA 6 second patch 01.003.000 targets story blockers, crashes and black screens",
+    summary:
+      "One week after the first update, Rockstar released a much longer patch on November 30 for PS5 and Xbox Series X|S. It is a bug-fix update: no new content, no 60fps mode, no PC or online news.",
+    body: [
+      "Rockstar's second post-launch GTA VI update rolled out on Monday, November 30, 2026, a week after the first. Kotaku lists it as version 1.003.000, and Den of Geek gives 01.003.000. It is for PS5 and Xbox Series X|S.",
+      "Kotaku reports download sizes of about 1.18 GB on PS5 and 2.34 GB on Xbox, and a staged rollout over roughly six hours. Den of Geek says the notes run far longer than the first patch's.",
+      "Fixes named in coverage: story and optional mission blockers, including a Chapter 3 bug after the mission Missing Tourists that stopped players switching characters; crashes; black screens; missing or out-of-sync audio; weather that got stuck or changed too quickly; a Chapter 2 time-of-day bug; wanted-level errors; partner and NPC behavior; vehicle physics; and GPS problems. Den of Geek adds a fix for a false autosave warning and an Xbox frame-rate problem after resuming the game.",
+      "What is not in it: neither outlet describes new content or a 60fps mode. Our 60fps page still reflects the 30fps target. A PC version and a GTA VI online mode remain unannounced.",
+      "We read the patch coverage rather than Rockstar's own notes page, so check Rockstar Support for the full list.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Kotaku",
+      url: "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/60fps", label: "GTA 6 60fps" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
