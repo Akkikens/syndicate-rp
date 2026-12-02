@@ -112,7 +112,7 @@ export const guides: Guide[] = [
           {
             title: "Autosave is unreliable",
             badge: "Reported",
-            body: "Video Games Chronicle (November 19) says autosave triggers infrequently, after major missions and some side missions, and that some players report it is not working as intended. It does not trigger mid-mission, per the same guide, which says Rockstar gave a reason: it stops players saving at an in-game choice and then checking the other options. On November 23 Rockstar's first patch (01.002.002) listed an autosave fix, per Push Square; we have not tested whether it resolved the problem, so keep saving by hand.",
+            body: "Video Games Chronicle (November 19) says autosave triggers infrequently, after major missions and some side missions, and that some players report it is not working as intended. It does not trigger mid-mission, per the same guide, which says Rockstar gave a reason: it stops players saving at an in-game choice and then checking the other options. On November 23 Rockstar's first patch (01.002.002) listed an autosave fix, per Push Square; on November 30 the second patch (01.003.000) reportedly fixed a false \"unable to autosave\" warning, per Den of Geek. We have not tested either fix, so keep saving by hand.",
           },
           {
             title: "No manual saves during missions",
