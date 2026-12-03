@@ -22,6 +22,59 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-graphics-downgrade-claims-after-patches",
+    seoTitle: "GTA 6 graphics downgrade claims: what's confirmed",
+    seoDescription: "Players say GTA VI looks worse after the first patch. Rockstar hasn't confirmed a downgrade; here is what is claimed and what isn't.",
+    date: "2026-12-03",
+    dateLabel: "December 3, 2026",
+    title: "GTA 6 graphics downgrade claims: players say it looks worse, Rockstar hasn't confirmed",
+    summary:
+      "Players on PS5, PS5 Pro and Xbox Series X|S are posting comparisons they say show reduced visual quality since the first patch. Rockstar has not confirmed any deliberate change. Treat it as an unconfirmed player claim.",
+    body: [
+      "Unconfirmed: since the first post-launch update, some players have posted side-by-side comparisons on Reddit and X that they say show GTA VI looking worse on PS5, PS5 Pro and Xbox Series X|S. Digital Trends, which reported on it on November 30, attributes the comparisons to players, not to any test it ran.",
+      "What players say they see: softer background textures, heavier depth-of-field blur, shorter draw distances and more pop-in, less detailed hair, flatter lighting at dusk, and fewer pedestrians and vehicles. Some fans guess at lower rendering resolution or changed upscaling to hold a steadier 30fps. That is speculation.",
+      "What Rockstar has said: nothing confirming a downgrade. IBTimes notes that Rockstar has not acknowledged a deliberate cut, released comparisons, or given a technical explanation. Its patch 1.003.000 notes do list fixes in a graphics section covering textures, reflections, shadows, anti-aliasing and pop-in, which is a bug-fix list, not an admission of a downgrade.",
+      "What isn't established: independent before-and-after testing that confirms a change. Until Rockstar or a technical outlet's controlled comparison says so, this stays a claim. Our 30fps story covers what Rockstar has said about performance targets.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Digital Trends",
+      url: "https://digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles",
+    },
+    related: [
+      { href: "/60fps", label: "GTA 6 60fps" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-patch-01-003-000-title-update-930-087-001",
+    seoTitle: "GTA 6 patch 1.003.000: mission, crash and weather fixes",
+    seoDescription: "Rockstar's second GTA VI update, 1.003.000 (TU 930.087.001), fixes missions, crashes, weather and an Xbox frame-rate bug on resume.",
+    date: "2026-12-03",
+    dateLabel: "December 3, 2026",
+    title: "GTA 6 patch 1.003.000 fixes missions, crashes, weather and a graphics list",
+    summary:
+      "Rockstar's second post-launch update, released November 30, is Title Update 930.087.001. Notes list fixes across ten categories, including crashes, weather and an Xbox frame-rate bug after resuming. It adds no 60fps mode.",
+    body: [
+      "Rockstar released its second GTA VI update on Monday, November 30, 2026: Title Update 930.087.001, shown as version 1.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S. It follows the November 23 patch.",
+      "Per Shacknews, which reproduces Rockstar's notes, the fixes are grouped into ten categories: headline fixes, player, partner, ambient population and NPC, police and wanted system, stores and clothing, gameplay, graphical and visual, vehicle physics, and UI and display.",
+      "Highlights as reported: crash and streaming fixes, weather that stopped progressing, a phone-related first-person bug, mission blockers, and an Xbox Series X|S frame-rate problem after resuming the game. The graphical section covers textures, reflections, shadows, anti-aliasing, pop-in and HDR behavior. Digital Trends counts 117 fixes; that tally comes from one outlet.",
+      "Size: about 1.18 GB on PS5 and PS5 Pro and 2.34 GB on Xbox Series X|S, per Digital Trends. The rollout is phased, so it may not appear for everyone immediately.",
+      "Not in the notes: a performance or 60fps mode. Players have also questioned image quality since the previous patch; see our Rumor Watch story. A PC version and a GTA VI online mode are still not announced.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews (Rockstar patch notes)",
+      url: "https://shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/60fps", label: "GTA 6 60fps" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
