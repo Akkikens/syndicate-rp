@@ -22,6 +22,35 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-second-patch-1-003-000",
+    seoTitle: "GTA 6 patch 1.003.000: story, weather, crash fixes",
+    seoDescription: "Rockstar's second GTA VI update, 1.003.000 (Title Update 930.087.001), fixes story blockers, weather, crashes and an Xbox frame rate bug. No new content.",
+    date: "2026-12-05",
+    dateLabel: "December 5, 2026",
+    title: "GTA 6 second patch 1.003.000: story blockers, weather and crash fixes, no new content",
+    summary:
+      "Rockstar's second post-launch update, released November 30 on PS5 and Xbox Series X|S, fixes progress-blocking missions, weather, crashes and more. Coverage describes it as fixes only. A December 7 follow-up is speculation, not an announcement.",
+    body: [
+      "Rockstar released its second GTA VI update on Monday, November 30, 2026. It is Title Update 930.087.001, which shows as version 1.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S, per Shacknews, which summarizes Rockstar's support notes. OpenCritic says it rolled out in stages.",
+      "Story and missions: the notes cover many issues that blocked progress across chapters, plus optional or story missions that failed to appear or advance. A duplicate Catering Truck problem that could block completion is cleared by restarting the game, and a Chapter 3 bug that stopped character switching after the mission Missing Tourists is fixed.",
+      "Stability and systems: fixes for crashes, black-screen soft locks, missing or out-of-sync audio, weather that got stuck or changed too fast, a Chapter 2 time-of-day bug, the phone and GPS. The incorrect \"unable to autosave\" warning is also fixed. On Xbox Series X|S, the frame rate after resuming the game is corrected.",
+      "Graphics: Shacknews lists fixes for textures, reflections, occlusion, anti-aliasing, shadows, grass and water pop-in and road textures. Reports say the notes add no new content and don't mention a new performance or 60fps mode, so our 30fps story still stands.",
+      "Size: one outlet reports roughly 1.18 GB on PS5 and 2.34 GB on Xbox. That comes from third-party tracking rather than Rockstar, so treat it as approximate.",
+      "Rumor watch: several outlets expect another Monday update on December 7 because both patches so far landed on Mondays. That is a guess from a pattern. Rockstar hasn't announced a schedule.",
+      "Still not announced: a PC version and a GTA VI online mode, as of December 5.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews: Title Update 930.087.001 patch notes",
+      url: "https://shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/60fps", label: "GTA 6 60fps" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
