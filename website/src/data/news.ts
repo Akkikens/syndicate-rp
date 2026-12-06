@@ -22,6 +22,34 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-second-patch-01-003-000-100-fixes",
+    seoTitle: "GTA 6 second patch 01.003.000: 100+ bug fixes",
+    seoDescription: "Rockstar's second GTA VI patch fixes 100+ bugs on PS5 and Xbox Series X|S, including progress blockers. No new content, per PC Games.",
+    date: "2026-12-06",
+    dateLabel: "December 6, 2026",
+    title: "GTA 6 second patch fixes 100+ bugs, including story blockers",
+    summary:
+      "Rockstar's second post-launch update for PS5 and Xbox Series X|S, released November 30, fixes more than 100 bugs, several of which could block progress. It adds no new content. A December 7 update is only speculation.",
+    body: [
+      "Rockstar's second post-launch GTA VI update rolled out on Monday, November 30, 2026, a week after the first one. PC Games (Germany) lists it as 01.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S. Other outlets use a different build identifier (930.087.001), so check the number shown on your own console.",
+      "Progress blockers: the notes, as reported, cover stuck or missing story and side missions, a Catering Truck mission that could appear twice, a Missing Tourists problem that blocked character switching, a vanishing marker in the It's a Date mission, and a Chapter 2 bug where time of day stopped advancing.",
+      "Other fixes reported: crashes, black screens and missing or out-of-sync audio; weather that stalled; warping and animation glitches for the player and partner; police, Wanted Level and NPC behavior; vehicle physics; store and clothing issues; GPS errors; a phone bug that left players stuck in first person; and interest payments on BuckMe accounts being blocked. Two outlets also list an Xbox Series X|S fix for an incorrect frame rate after resuming the game.",
+      "Size: PC Games and The Game Haus both put the download between roughly 1.18 GB (PS5) and 2.34 GB (Xbox). PC Games says the PS5 rollout is staged to reduce server load and that players shouldn't expect new gameplay content.",
+      "Rumor watch: GameGPU suggests the next update could land Monday, December 7 if Rockstar keeps a weekly pace. That is speculation. GameGPU itself says there is no official confirmation of a date, and Rockstar has announced no schedule.",
+      "Still not announced: a PC version and a GTA VI online mode. Our first-patch story covers the November 23 update.",
+    ],
+    tag: "Official",
+    source: {
+      label: "PC Games",
+      url: "https://www.pcgames.de/GTA-6-Spiel-55239/News/New-update-with-over-100-bug-fixes-1561524/",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
