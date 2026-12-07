@@ -22,6 +22,30 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-title-update-930-087-001",
+    date: "2026-12-07",
+    dateLabel: "December 7, 2026",
+    title: "GTA 6's second update, Title Update 930.087.001, is a large bug-fix pass",
+    summary:
+      "Rockstar's second post-launch update, published November 30, covers story blockers, crashes, stuck weather and an Xbox frame-rate problem after resuming. It adds no new modes and says nothing about PC or online.",
+    body: [
+      "A week after the first patch, Rockstar released its second GTA VI update on Monday, November 30, 2026. Shacknews lists it as Title Update 930.087.001 for PS5 and Xbox Series X|S and says Rockstar posted the full notes on its support site. We opened the Shacknews write-up; we could not open Rockstar's own notes page in this session, so the details below are as reported.",
+      "The notes are almost entirely fixes. Shacknews groups them into story progression blockers and missing or stuck missions, crashes and black screens, audio desync, autosave warnings, and an Xbox Series X|S frame-rate issue after resuming the game.",
+      "Smaller items cover partner and NPC behavior, police and Wanted-level problems, shop and clothing bugs, activities such as the shooting range, pool, mini golf and fishing, vehicle physics and disappearing cars, map and UI issues, and graphical glitches like textures, reflections, shadows and pop-in.",
+      "Not covered by the report: download size (Shacknews doesn't give one) and any mention of PC or an online mode. Neither has been announced. Other outlets put the number of individual fixes above 100; we haven't confirmed an exact count, so we are not quoting one.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews: Title Update 930.087.001 patch notes",
+      url: "https://shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
