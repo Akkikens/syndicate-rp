@@ -22,6 +22,33 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-second-patch-100-plus-fixes",
+    seoTitle: "GTA 6 second patch: 100+ fixes on PS5 and Xbox",
+    seoDescription: "Rockstar's second GTA VI update, live November 30, targets story blockers, crashes, weather and an Xbox frame-rate bug. No 60fps, no online mode.",
+    date: "2026-12-09",
+    dateLabel: "December 9, 2026",
+    title: "GTA 6 second patch fixes 100+ bugs, from story blockers to Xbox frame rate",
+    summary:
+      "Rockstar's second post-launch update went live on November 30 for PS5 and Xbox Series X|S. It is a large bug-fix patch: story blockers, crashes, weather, stores and a frame-rate bug on Xbox. It adds no new modes.",
+    body: [
+      "Rockstar's second post-launch GTA VI update went live on November 30, 2026, a week after the first patch we covered. Shacknews lists the notes as Title Update 930.087.001; Journal Arta calls it update 01.003.000 and says it fixes more than 100 bugs. The numbering differs between outlets, so check the version shown on your own console.",
+      "Shacknews' summary of the notes: many fixes for issues that stopped story progress across all chapters, plus optional missions that did not appear; a long list of crash and black-screen fixes; weather that stalled or changed too fast; audio, GPS and phone bugs; and fixes to textures, shadows and level-of-detail pop-in.",
+      "Money, saves and stores: the notes fix an autosave warning that displayed incorrectly, a mission that could appear twice and block completion (rebooting clears it), interest payments blocked on BuckMe account balances, wrong store prices, weapons that could not be bought, missing Ultimate Edition content, clothing vanishing from wardrobes, and stunt jumps that failed to register.",
+      "Platform note: the patch also fixes an incorrect frame rate on Xbox Series X|S after resuming the game. That is a bug fix, not a performance mode. NoobFeed says the update's graphics changes follow player claims of a visual downgrade, but it does not quote Rockstar confirming any downgrade, and we have not seen the claim confirmed anywhere.",
+      "Still not announced: a 60fps mode (NoobFeed notes none has been added), a GTA VI online mode and a PC version. Journal Arta says Rockstar has not given an online release date.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews: Title Update 930.087.001 patch notes",
+      url: "https://www.shacknews.com/article/151506",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/60fps", label: "GTA 6 60fps" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
