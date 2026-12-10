@@ -82,6 +82,21 @@ export default function PcPage() {
             confirmed it. Treat it as a rumor.
           </p>
         </div>
+        <div className="neon-card rounded-md p-6 sm:p-8">
+          <h3 className="display text-xl">
+            Take-Two DMCA notices{" "}
+            <span className="font-mono text-xs uppercase tracking-[0.14em] text-grape-text">
+              Not an announcement
+            </span>
+          </h3>
+          <p className="mt-3 leading-relaxed text-muted">
+            In early December 2026 Take-Two filed takedown notices against
+            unofficial GTA VI PC ports on GitHub. One notice refers to its own
+            &quot;commercial release&quot;, which some outlets read as a PC
+            hint. It is legal wording, not a platform announcement; no PC
+            version, date or window has been announced.
+          </p>
+        </div>
       </section>
 
       <section className="mt-14">
