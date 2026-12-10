@@ -22,6 +22,60 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "take-two-dmca-gta-6-pc-ports-commercial-release",
+    seoTitle: "Take-Two DMCA notices on GTA 6 PC ports: what they mean",
+    seoDescription: "Take-Two filed GitHub takedowns against unofficial GTA 6 PC ports in early December. Its wording is not a PC announcement; none has been made.",
+    date: "2026-12-10",
+    dateLabel: "December 10, 2026",
+    title: "Take-Two's GitHub takedowns on GTA 6 PC ports: wording isn't a PC announcement",
+    summary:
+      "Take-Two has filed DMCA notices against unofficial GTA VI PC ports on GitHub. One notice refers to its own \"commercial release\", which some read as a PC hint. Neither Rockstar nor Take-Two has announced a PC version.",
+    body: [
+      "As of December 10, 2026, no official GTA VI PC version, date or window has been announced. What changed this month is a set of legal notices.",
+      "Games.gg reports Take-Two filed 11 DMCA notices on December 1, ten of them aimed at unofficial GTA VI PC port projects on GitHub, including forks. It says Take-Two's stated basis is that unauthorized parties distributed console builds, and that GitHub also pointed to Rockstar's terms, which bar reverse engineering. Games.gg adds that other unofficial port pages were still up at the time.",
+      "Dexerto reports a further notice dated December 3. It describes a PC build made \"prior to Take-Two's commercial release\", and Dexerto notes that this phrasing has led fans to expect a PC release but is not a confirmation.",
+      "Our read: the wording is a legal document, not a platform announcement. Treat any claim that these notices confirm PC as unconfirmed. The earlier GamesBeat report of a Q1 2027 target also remains unconfirmed by Rockstar and Take-Two.",
+      "We are not linking to or covering the unofficial ports themselves.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Dexerto",
+      url: "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882",
+    },
+    related: [
+      { href: "/pc", label: "GTA 6 on PC" },
+      { href: "/gta-v", label: "Play GTA V roleplay on PC now" },
+    ],
+  },
+  {
+    slug: "gta-6-title-update-930-087-001-117-fixes",
+    seoTitle: "GTA 6 title update 930.087.001: 117 fixes reported",
+    seoDescription: "Rockstar's November 30 GTA VI update fixes mission blockers, crashes and an Xbox frame-rate bug after resuming. It applies to PS5 and Xbox only.",
+    date: "2026-12-10",
+    dateLabel: "December 10, 2026",
+    title: "GTA 6's second update (930.087.001) fixes mission blockers, crashes and an Xbox frame-rate bug",
+    summary:
+      "Rockstar's November 30 title update covers story blockers, crashes, black screens and graphics glitches on PS5 and Xbox Series X|S. Notes list one frame-rate fix, for Xbox after resuming the game.",
+    body: [
+      "Rockstar released GTA VI title update 930.087.001 on November 30, 2026, following the first patch of November 23. Shacknews, which reproduces the notes, lists it for PS5 and Xbox Series X|S. Gadget Review gives version numbers 01.003.000 on PS5 and 1.0.3.0 on Xbox, and counts 117 fixes.",
+      "Progression: the notes cover blocking issues across chapters, stuck or unavailable missions, and a Chapter 3 problem with switching characters. Gadget Review cites a Jason and Lucia switch lockout after the mission Missing Tourists.",
+      "Stability and polish: crashes, black screens, audio desync, phone lockups and a falsely displayed autosave warning, plus vehicle, texture, shadow and reflection fixes.",
+      "Frame rate: the only item is incorrect frame rate on Xbox Series X|S after resuming the game. It does not change GTA VI's 30fps console target.",
+      "Gadget Review, citing Kotaku, puts the download at roughly 1.18 GB on PS5 and 2.34 GB on Xbox; we haven't confirmed that figure with Rockstar. Gadget Review says it is unconfirmed whether the graphics fixes fully resolve launch complaints. Rockstar's support page is the definitive list.",
+      "Not mentioned: a PC version or an online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews",
+      url: "https://www.shacknews.com/article/151506",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/60fps", label: "GTA 6 frame rate" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
