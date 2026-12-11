@@ -22,6 +22,58 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-third-update-december-8-patch-notes",
+    seoTitle: "GTA 6 December 8 update: mission and autosave fixes",
+    seoDescription: "Rockstar's third GTA VI update, 1.003.001 on PS5, fixes Fully Catered, Power Play, The Cartel Heist, autosave and LOD pop-in on PS5 and Xbox.",
+    date: "2026-12-11",
+    dateLabel: "December 11, 2026",
+    title: "GTA 6 third update (December 8) fixes three missions, autosave and LOD pop-in",
+    summary:
+      "Rockstar's December 8 update for PS5 and Xbox Series X|S targets story bugs in chapters three and four, autosave, a heat haze glitch and level-of-detail pop-in. Nothing about PC or an online mode.",
+    body: [
+      "Rockstar released its third GTA VI update on December 8, 2026, for PS5 and Xbox Series X|S. Digital Trends gives the version as 1.003.001 on PS5 and 1.0.3.1 on Xbox, with downloads of roughly 612 MB on PS5 and 1.77 GB on Xbox. PlayStation LifeStyle describes the PS5 rollout as phased, so it may not appear for everyone at once.",
+      "Mission fixes, per Pure Xbox and PlayStation LifeStyle: Fully Catered no longer shows up twice in the mission list or crashes on completion; Power Play no longer blocks photographing objective items or flipping the whiteboard; and The Cartel Heist no longer loses the explosive bags from the van after you die.",
+      "General fixes in the same notes: improved autosave behaviour, a heat haze graphics issue, merged and invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, wanted levels not applying correctly, wrong links on Store Page tiles, LOD pops, and text errors in several languages.",
+      "What the notes don't cover: PC, a GTA VI online mode, or any change to the 30fps target. Players also report remaining problems in reader comments, which are anecdotal and not confirmed by Rockstar.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://www.digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs/",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
+    slug: "gta-6-second-update-november-30-patch-notes",
+    seoTitle: "GTA 6 November 30 update: 100+ fixes on PS5 and Xbox",
+    seoDescription: "Rockstar's second GTA VI update, title update 930.087.001, landed November 30 with over 100 fixes for missions, crashes, GPS, weather and visuals.",
+    date: "2026-12-11",
+    dateLabel: "December 11, 2026",
+    title: "GTA 6 second update (November 30) brought 100+ fixes for missions, crashes and visuals",
+    summary:
+      "Rockstar's second GTA VI update, on November 30, is the big one between the first patch and December 8: over 100 fixes covering story progression, crashes, GPS, weather and graphics on PS5 and Xbox Series X|S.",
+    body: [
+      "We missed covering this at the time. Shacknews dates Rockstar's second GTA VI update to November 30, 2026, for PS5 and Xbox Series X|S, and lists it as title update 930.087.001. The Tab counts 117 updates, fixes and improvements; Shacknews does not list a file size.",
+      "Progression and stability: many chapter-blocking and stuck mission bugs, a Catering Truck mission that could appear twice, numerous crashes, black-screen softlocks and audio sync problems.",
+      "Systems and AI: GPS errors, phone and camera bugs, weather and time-of-day stalls, wanted level errors, store and clothing issues, player warping, partner behaviour and NPC pathing.",
+      "Visuals: Shacknews lists fixes for texture, reflection, occlusion, anti-aliasing and shadow problems, pop-in on lighting, grass, water and vehicle LODs, blurry road textures, and a framerate issue on Xbox Series X|S after resuming the game. The Tab reports no PC-specific fixes, and a GTA VI online mode is still unannounced.",
+      "Our later story covers the third update, released December 8.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews",
+      url: "https://www.shacknews.com/article/151506",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
