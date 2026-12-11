@@ -140,7 +140,7 @@ export const guides: Guide[] = [
     faq: [
       {
         q: "Does GTA 6 have autosave?",
-        a: "Yes, but Video Games Chronicle reports it triggers infrequently and inconsistently, and some players say it is not working as intended. Rockstar's first patch on November 23 lists an autosave fix, per Push Square. Save manually as well.",
+        a: "Yes, but Video Games Chronicle reports it triggers infrequently and inconsistently, and some players say it is not working as intended. Rockstar's first patch on November 23 lists an autosave fix, per Push Square, and the December 8 update lists improved autosave again, per Digital Trends. Save manually as well.",
       },
       {
         q: "How do you save in GTA 6?",
