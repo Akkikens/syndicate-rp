@@ -22,6 +22,58 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-original-score-by-justice-out-now",
+    seoTitle: "GTA 6 Original Score by Justice is out now",
+    seoDescription: "Rockstar's GTA VI music page lists Original Score by Justice as available: 30 tracks plus 21 digital bonus tracks, on streaming, CD and vinyl.",
+    date: "2026-12-12",
+    dateLabel: "December 12, 2026",
+    title: "GTA VI Original Score by Justice is now available on streaming, CD and vinyl",
+    summary:
+      "Rockstar's GTA VI music page lists the instrumental Original Score by Justice as available now: 30 tracks across formats, plus 21 digital bonus tracks.",
+    body: [
+      "Rockstar's official GTA VI music page now lists Grand Theft Auto VI: Original Score, composed by the French duo Justice, as \"Now available\". Other outlets had reported a December 11 release date; the page we opened does not state a date itself.",
+      "What the page lists: 30 tracks across all formats, plus 21 digital bonus tracks (51 in total). It is available on major streaming services, with CD and vinyl copies on sale.",
+      "This is the instrumental score, a separate release from the vocal soundtrack album that launched alongside the game on November 19.",
+      "Nothing here changes the game itself. Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Rockstar Games: GTA VI music",
+      url: "https://www.rockstargames.com/VI/music",
+    },
+    related: [
+      { href: "/game", label: "About GTA 6" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-title-update-930-087-001-fixes-progress-blockers",
+    seoTitle: "GTA 6 update 930.087.001: 117 fixes, progress blockers",
+    seoDescription: "Rockstar's second GTA VI update, 930.087.001, fixes crashes, progress-blocking bugs and an Xbox frame-rate issue on PS5 and Xbox Series X|S.",
+    date: "2026-12-12",
+    dateLabel: "December 12, 2026",
+    title: "GTA 6 second update 930.087.001 fixes around 120 bugs, many blocking story progress",
+    summary:
+      "Rockstar's update from November 30 is almost entirely bug fixes: progress blockers across all chapters, crashes, black-screen stalls, audio sync, GPS and weather problems. It adds no new content.",
+    body: [
+      "We missed this one in our earlier coverage, so here is a catch-up. Rockstar published notes for GTA VI title update 930.087.001 on November 30, 2026, for PS5 and Xbox Series X|S. It follows the first patch we covered on November 23.",
+      "Shacknews, which read Rockstar's notes, says the headline item is a fix for a significant number of issues across all chapters that were blocking progress. Video Games Chronicle counts around 120 fixes; TechPowerUp's headline puts it at 117, so exact totals vary by outlet.",
+      "Other fixes reported: crashes, black-screen soft locks, missing or out-of-sync audio, weather and time-of-day progression, GPS and phone bugs, wanted-level glitches, plus many animation, NPC, vehicle and graphics tweaks. VGC also says it fixes a frame-rate problem on Xbox Series X|S after resuming a game, linked to an exploit involving changing the refresh rate before Quick Resume.",
+      "Size: VGC says just over 1 GB. Another outlet, PlayDay, reports about 612 MB on PS5 and 1.7 GB on Xbox for what it also calls 930.087.001, so we are not giving a firm download size; your console will show the real figure.",
+      "Shacknews notes there is no new content or feature in the notes. Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews (Rockstar patch notes)",
+      url: "https://www.shacknews.com/article/151506",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
