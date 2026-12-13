@@ -22,6 +22,32 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-update-1-003-001-mission-fixes",
+    seoTitle: "GTA 6 update 1.003.001: mission fixes, autosave",
+    seoDescription: "Rockstar's December 8 GTA VI update fixes chapter 3 and 4 mission blockers, autosave and visual glitches on PS5 and Xbox Series X|S.",
+    date: "2026-12-13",
+    dateLabel: "December 13, 2026",
+    title: "GTA 6 update 1.003.001 fixes chapter 3 and 4 mission blockers and autosave",
+    summary:
+      "Rockstar's December 8 update for GTA VI on PS5 and Xbox Series X|S targets stuck story missions, autosave reliability and a handful of visual bugs. Download sizes differ between reports.",
+    body: [
+      "Rockstar released another GTA VI update on Tuesday, December 8, 2026. It is version 1.003.001 on PS5 and 1.0.3.1 on Xbox, per PlayStation LifeStyle and Digital Trends. Game Rant lists it under the build label 930.087.001 and notes that earlier weekly updates arrived on November 23 and November 30.",
+      "Mission fixes in the notes as reported: Fully Catered no longer shows up twice in the mission list or crashes on completion; in Power Play you can photograph the objective items and flip the whiteboard again; in The Cartel Heist the explosive bags no longer vanish from the van if you die during the mission.",
+      "General fixes: improved autosave reliability, a heat haze graphics problem, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the in-game phone, wanted levels not applying correctly, incorrect links on Store Page tiles, LOD pop-in, and text issues in several languages.",
+      "Size: reports disagree. Digital Trends says about 612 MB on PS5 and 1.77 GB on Xbox, PlayStation LifeStyle calls it under 1 GB on PS5, and Game Rant says about 1.8 GB. Check the size on your own console. PlayStation LifeStyle says the rollout is phased, so it may not reach everyone at once.",
+      "Still not announced by Rockstar or Take-Two: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Game Rant",
+      url: "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
