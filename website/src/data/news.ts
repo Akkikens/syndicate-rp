@@ -22,6 +22,33 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-update-1-003-001-december-8",
+    seoTitle: "GTA 6 December 8 update 1.003.001: mission fixes, autosave",
+    seoDescription: "Rockstar's December 8 GTA VI update (1.003.001) fixes stuck missions, autosave, heat haze and LOD pop-in on PS5 and Xbox Series X|S, per Beebom.",
+    date: "2026-12-14",
+    dateLabel: "December 14, 2026",
+    title: "GTA 6 December 8 update 1.003.001 fixes stuck missions, autosave and heat haze",
+    summary:
+      "Rockstar's December 8 update for GTA VI targets three mission blockers, autosave, a heat haze glitch and LOD pop-in on PS5 and Xbox Series X|S. Download sizes differ between outlets.",
+    body: [
+      "Rockstar released a GTA VI update on December 8, 2026 for PS5 and Xbox Series X|S. Beebom lists it as version 1.003.001 (title update 930.087.001); Digital Trends gives 1.003.001 on PS5 and 1.0.3.1 on Xbox and calls it the third major patch. We did not open a Rockstar page for these notes, so the details below are as reported by those outlets.",
+      "Missions: Beebom lists fixes for Fully Catered (a duplicate mission listing and a crash on completion), Power Play (objectives that couldn't be photographed and a whiteboard that wouldn't flip) and The Cartel Heist (explosive bags missing from the van after dying on the mission).",
+      "General fixes it lists: autosave problems, a heat haze graphics glitch, merged or invisible player models, a player getting stuck in Joey's Mod Shop, clipping through the map when using the in-game phone, wanted levels not applying correctly, incorrect links on Store Page tiles, LOD pop-in, and in-game text in supported languages.",
+      "Size: outlets disagree. Beebom says about 643 MB on PS5 in a phased rollout and about 1.77 GB on Xbox; Digital Trends says about 612 MB on PS5 and 1.77 GB on Xbox. If you don't see the update on PS5 yet, check again later.",
+      "Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Beebom",
+      url: "https://beebom.com/gta-6-december-8-update-930-087-001-released/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
