@@ -22,6 +22,82 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-003-001-mission-fixes",
+    seoTitle: "GTA 6 patch 1.003.001: mission, autosave and LOD fixes",
+    seoDescription: "Rockstar's December 8 GTA VI patch fixes three story missions, autosave reliability and LOD pop-in on PS5 and Xbox. No new content, per reports.",
+    date: "2026-12-15",
+    dateLabel: "December 15, 2026",
+    title: "GTA 6 patch 1.003.001 fixes three story missions, autosaves and LOD pop-in",
+    summary:
+      "Rockstar's December 8 update is a bug-fix release for PS5 and Xbox Series X|S. It unblocks Fully Catered, Power Play and The Cartel Heist and improves autosave reliability. Outlets report no new content.",
+    body: [
+      "Rockstar released its third post-launch update for GTA VI on December 8, 2026. Digital Trends lists it as version 1.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S; Game Rant cites the title-update number 930.087.001 from Rockstar's notes.",
+      "Mission fixes, per Game Rant's rundown of the notes: Fully Catered no longer appears twice in the mission list or crashes on completion; in Power Play you can photograph the objective items and flip the whiteboard again; and in The Cartel Heist the explosive bags return to the van if you die during the mission.",
+      "General fixes include more reliable autosaves, a heat haze graphics glitch, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, wanted levels not applying correctly, level-of-detail pop-in, wrong links on Store Page tiles, and text errors in several languages.",
+      "Download size varies by outlet and platform. Digital Trends gives about 612 MB on PS5 and 1.77 GB on Xbox; Game Rant says about 1.8 GB. The coverage we opened describes a fix-only update with no new content, and none of it mentions a PC version.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Game Rant",
+      url: "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "take-two-github-takedown-gta-6-pc-ports",
+    seoTitle: "Take-Two GitHub takedown of GTA 6 PC ports: what it means",
+    seoDescription: "Take-Two filed a December 3 GitHub takedown against projects running leaked GTA VI console builds on PC. It is not a PC announcement.",
+    date: "2026-12-15",
+    dateLabel: "December 15, 2026",
+    title: "Take-Two takes down GTA 6 PC-port projects on GitHub; a PC release is still not announced",
+    summary:
+      "A December 3 Take-Two takedown notice targets projects that turned leaked console builds into PC builds. Some outlets read its wording as a sign of a future PC release. Neither Rockstar nor Take-Two has announced one.",
+    body: [
+      "Dexerto reports that on December 3, 2026 Take-Two's IP enforcement team filed a takedown notice on GitHub against projects trying to run GTA VI on PC from leaked console builds. MP1st dates its coverage December 4 and links to a file dated December 3.",
+      "According to Dexerto, the notice says unauthorized parties began obtaining and distributing PS5 and Xbox Series builds around November 20 and used GitHub to create a working PC build \"prior to Take-Two's commercial release.\" We could not open the notice itself, so we rely on these reports for its wording.",
+      "Rumor watch: MP1st and Dexerto read that phrase as a hint that a PC release is planned. That is their inference. Both say neither Take-Two nor Rockstar has announced a PC version, date or window, and a legal notice is not a platform announcement.",
+      "We are not linking to or describing the leaked builds. For context, our earlier PC story covers Take-Two's CEO saying platform news comes from its labels, and an unconfirmed GamesBeat report pointing to Q1 2027.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Dexerto",
+      url: "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882",
+    },
+    related: [
+      { href: "/pc", label: "GTA 6 on PC" },
+      { href: "/gta-v", label: "Play GTA V roleplay on PC now" },
+    ],
+  },
+  {
+    slug: "gta-6-patch-1-003-000-117-fixes-visual-downgrade-claims",
+    seoTitle: "GTA 6 patch 1.003.000: 117 fixes, downgrade claims unconfirmed",
+    seoDescription: "Rockstar's November 30 GTA VI update lists 117 fixes. Players claim lower visual quality; Rockstar hasn't confirmed any change, per Digital Trends.",
+    date: "2026-12-15",
+    dateLabel: "December 15, 2026",
+    title: "GTA 6 patch 1.003.000 lists 117 fixes; visual downgrade claims are unconfirmed",
+    summary:
+      "Rockstar's November 30 update targets crashes, weather loops, autosave and mission bugs. Players say graphics look worse afterwards, but Rockstar has made no statement acknowledging a visual change.",
+    body: [
+      "Rockstar's second post-launch update for GTA VI rolled out in phases on November 30, 2026, per Digital Trends. It is version 1.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S (title update 930.087.001).",
+      "Digital Trends counts 117 fixes but does not itemize them. It cites crashes, weather that got stuck in a loop, autosave glitches, mission progression bugs, being stuck in first-person view after using the phone, and an Xbox framerate problem after resuming the game.",
+      "Rumor watch: players on PS5, PS5 Pro and Xbox Series X|S posted side-by-side comparisons on Reddit and X claiming reduced graphical fidelity after the patch. Digital Trends says many fans suspect lower resolution, reflections or upscaling, but calls this speculation and notes Rockstar has not acknowledged any visual change. Treat it as unconfirmed.",
+      "A smaller follow-up, 1.003.001, arrived on December 8; see our separate story.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Digital Trends",
+      url: "https://www.digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/60fps", label: "GTA 6 frame rate" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
