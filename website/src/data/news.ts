@@ -22,6 +22,81 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "xbox-wrongly-suspends-gta-6-players-achievement",
+    seoTitle: "Xbox wrongly suspended GTA 6 players over an achievement",
+    seoDescription: "Xbox says some accounts were wrongly suspended after a GTA VI Chapter 2 achievement with profanity auto-shared. A fix is out; here is how to avoid it.",
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    title: "Xbox says it wrongly suspended GTA 6 players over a Chapter 2 achievement",
+    summary:
+      "Xbox Support says automated systems incorrectly suspended some accounts after a GTA VI achievement with profanity in its title was shared automatically. It says a fix is out and suspensions are being removed.",
+    body: [
+      "On December 14, 2026, Xbox Support acknowledged that some Xbox accounts were incorrectly suspended after achievements containing profanity were automatically shared online and reported by other players, according to Video Games Chronicle.",
+      "VGC says the achievement is earned by finishing Chapter 2 of GTA VI. Affected players got two-day suspensions that blocked messaging, multiplayer and media uploads.",
+      "Xbox's statement, as quoted by VGC, says a fix has been issued and that it has begun removing suspensions given for this reason. We haven't seen Xbox say every affected account has been restored, so if yours is still restricted, contact Xbox Support.",
+      "To avoid it, VGC says you can switch off the activity feed: press the Xbox button, then go to Profile & System, Settings, Preferences, Activity Feed. This is an Xbox platform moderation issue, not a Rockstar one, and it affects Xbox only.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Video Games Chronicle",
+      url: "https://videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
+    },
+    related: [
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-game-awards-2026-game-of-the-year",
+    seoTitle: "GTA 6 wins Game of the Year at The Game Awards 2026",
+    seoDescription: "GTA VI won Game of the Year at The Game Awards 2026 on December 10, plus more trophies. Only Best Art Direction got away, per NPR.",
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    title: "GTA VI wins Game of the Year at The Game Awards 2026",
+    summary:
+      "Grand Theft Auto VI took Game of the Year at The Game Awards on December 10, 2026, along with several other trophies. Outlets differ slightly on the total.",
+    body: [
+      "The Game Awards 2026 took place on December 10 in Los Angeles, per NPR. GTA VI won Game of the Year.",
+      "NPR says the game was nominated nine times and won eight, losing only Best Art Direction to The Legend of Zelda: Ocarina of Time.",
+      "Video Games Chronicle's winners list shows GTA VI winning Game of the Year, Best Game Direction, Best Narrative, Best Audio Design, Best Score & Music, Best Performance and Best Action/Adventure. VGC's headline text says eight awards, but its list shows seven and counts eight nominations, so the exact total differs between outlets. Check the official Game Awards listing for the final count.",
+      "The show brought no new GTA VI announcements that we could find. A PC version and a GTA VI online mode remain unannounced.",
+    ],
+    tag: "Business",
+    source: {
+      label: "NPR (via KUOW)",
+      url: "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees",
+    },
+    related: [
+      { href: "/release-date", label: "GTA 6 release date & launch" },
+      { href: "/pc", label: "GTA 6 on PC" },
+    ],
+  },
+  {
+    slug: "gta-6-december-8-patch-1-003-001",
+    seoTitle: "GTA 6 December 8 patch 1.003.001: mission and save fixes",
+    seoDescription: "Rockstar's third GTA VI update, 1.003.001 on PS5, fixes mission blockers, autosave and pop-in. About 612 MB on PS5 and 1.77 GB on Xbox.",
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    title: "GTA 6's December 8 patch fixes mission blockers, autosaves and pop-in",
+    summary:
+      "Rockstar's third GTA VI update came out December 8 on PS5 and Xbox Series X|S. It fixes progression blockers in three missions, autosave reliability and some graphical glitches, and adds no content.",
+    body: [
+      "Digital Trends reports that Rockstar released a new update on December 8, 2026: version 1.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S. It calls it the third major patch. It lists the download at about 612 MB on PS5 and 1.77 GB on Xbox.",
+      "Fixes listed: progression problems in Fully Catered, Power Play and The Cartel Heist, mostly in chapters three and four, where one mission appeared twice and blocked completion; more reliable autosaves; a heat haze visual glitch; distant scenery popping in; and text errors across supported languages.",
+      "Sortiraparis, which also covered the patch, says some players still report weather stuck on sunny days, and that Ultimate Edition outfits still don't appear in game, with no fix date from Rockstar. Those are player reports relayed by one outlet; we haven't found a Rockstar statement on either.",
+      "Our earlier story covers the first patch, 01.002.002. Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
