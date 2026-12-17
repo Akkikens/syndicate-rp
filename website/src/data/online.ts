@@ -67,6 +67,11 @@ export const onlinePage: InfoPageData = {
           body: "Some outlets say Take-Two indicated online would come well after the campaign. That line traces to a forum user's transcription of the shareholder meeting, and Notebookcheck notes the CEO quotes concerned GTA V's online. Treat it as secondhand.",
         },
         {
+          title: "Kotaku report: summer 2027 or later",
+          badge: "Reported",
+          body: "Dexerto relays a December 9 Kotaku report, citing anonymous sources, that the online mode is still in development and may not arrive before summer 2027, possibly as a beta. Rockstar has not confirmed any of it. See our Rumor Watch story.",
+        },
+        {
           title: "Predictions of a 2027 date",
           badge: "Not confirmed",
           body: "Predicted windows, such as 2027, come from commentators, not from Take-Two. We do not repeat them as expectations.",

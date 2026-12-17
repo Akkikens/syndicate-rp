@@ -22,6 +22,84 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-online-reportedly-summer-2027-or-later",
+    seoTitle: "GTA 6 online mode: report says summer 2027 or later",
+    seoDescription: "Kotaku reports, via anonymous sources, that GTA VI's online mode is still in development. Unconfirmed: Rockstar has announced no online mode or date.",
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    title: "Rumor Watch: GTA 6 online reportedly not before summer 2027, per Kotaku",
+    summary:
+      "A December 9 Kotaku report, relayed by Dexerto, says GTA VI's online mode is still in development and may not arrive until summer 2027 or later. Rockstar has announced no online mode and no date, so this is unconfirmed.",
+    body: [
+      "Unconfirmed: this is a single-outlet report from anonymous sources, and Rockstar and Take-Two have said nothing official about a GTA VI online mode. We could not open Kotaku's original piece, so we are relying on Dexerto's account of it, published December 9, 2026.",
+      "According to Dexerto's summary, multiple unnamed sources told Kotaku the mode is far from ready. Rockstar reportedly aimed for roughly six months after the base game, possibly starting as a beta, but some sources think it could slip beyond summer 2027. One source reportedly said significant work was still outstanding as of September.",
+      "Dexerto notes that earlier leaks pointing to a December release had proven unreliable. Treat the new timing as a rumor, not a schedule.",
+      "What is confirmed: GTA VI launched as a single-player game on PS5 and Xbox Series X|S, and no PC version has been announced. Our online page tracks what has actually been said.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Dexerto (citing Kotaku)",
+      url: "https://dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+    },
+    related: [
+      { href: "/online", label: "GTA 6 Online: what's confirmed" },
+      { href: "/pc", label: "GTA 6 on PC" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-game-of-the-year-and-60-million-estimate",
+    seoTitle: "GTA 6 wins Game of the Year; 60M sales is an estimate",
+    seoDescription: "GTA VI won GOTY at The Game Awards 2026. A third-party firm estimates about 60 million copies in three weeks; Take-Two hasn't confirmed it.",
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    title: "GTA 6 wins Game of the Year, and a third-party firm estimates 60 million copies",
+    summary:
+      "GTA VI took Game of the Year at The Game Awards 2026. Separately, Alinea Analytics estimates about 60 million copies sold in three weeks. That is an outside estimate, not a Take-Two figure.",
+    body: [
+      "Awards: GTA VI won Game of the Year at The Game Awards 2026, per LevelUp's December 10 report. It says Rockstar members accepted the award and thanked fans, and that the game won several other awards, which the piece does not list.",
+      "Sales estimate: Polygon, via Yahoo Finance, reports that Alinea Analytics, a third-party research firm, estimates about 60 million copies sold in roughly three weeks. Its earlier opening-weekend estimate was 44.9 million, with 33.7 million on PS5 and 11.2 million on Xbox Series. Alinea's numbers are an independent estimate, not a disclosure from Rockstar or Take-Two.",
+      "What Take-Two has actually said: about $3.79 billion in day-one retail sales, including 32.5 million units sold before release. Sensor Tower's earlier estimate, covered in our day-3 story, was lower, so third-party figures differ widely.",
+      "Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Business",
+    source: {
+      label: "Yahoo Finance (Polygon report)",
+      url: "https://finance.yahoo.com/media-advertising/articles/third-party-estimate-puts-gta-191949740.html",
+    },
+    related: [
+      { href: "/release-date", label: "GTA 6 release date & launch" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-patches-nov-30-and-dec-8",
+    seoTitle: "GTA 6 patches: Nov 30 fix list and Dec 8 softlock fixes",
+    seoDescription: "Rockstar's Nov 30 title update fixed over 100 issues; the Dec 8 update targets three mission softlocks on PS5 and Xbox Series X|S.",
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    title: "GTA 6 patches since launch: the big November 30 fix list and December 8 softlock fixes",
+    summary:
+      "Rockstar's November 30 title update tackled progression blockers, crashes and stuck weather, and the December 8 update fixed three mission softlocks. Both are for PS5 and Xbox Series X|S.",
+    body: [
+      "Two updates followed our first-patch story from November 23.",
+      "November 30: Shacknews, quoting Rockstar's notes, lists Title Update 930.087.001 with roughly 118 items, though the count depends on how the grouped notes are tallied. It covers issues blocking progress across all chapters, missing story missions, crashes, black-screen softlocks, GPS and audio sync problems, autosave warnings, and weather or time of day getting stuck. The only explicit frame-rate item is an incorrect frame rate on Xbox Series X and S after resuming the game.",
+      "December 8: Game Rant and Pure Xbox report notes published on Rockstar's support site. The update mainly targets three softlocks, in the missions Fully Catered, Power Play and The Cartel Heist. It also improves autosave and fixes a heat-haze graphics issue, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, Wanted levels not applying correctly, incorrect Store Page tile links, LOD pop-in and in-game text in several languages. Pure Xbox puts the Xbox download at about 1.77 GB.",
+      "Outlets differ on the Dec 8 version label and PS5 download size, so check your console's update screen. Neither update, as reported, adds a 60fps mode, a PC version or an online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews (Nov 30 notes) and Game Rant (Dec 8 notes)",
+      url: "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/60fps", label: "GTA 6 60fps" },
+      { href: "/guides", label: "GTA 6 guides" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
