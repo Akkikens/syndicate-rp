@@ -22,6 +22,59 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-game-of-the-year-game-awards-2026",
+    seoTitle: "GTA 6 wins Game of the Year at The Game Awards 2026",
+    seoDescription: "GTA VI took Game of the Year at The Game Awards 2026. Game Informer counts eight wins in all. Still no PC version or online mode announced.",
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    title: "GTA 6 wins Game of the Year at The Game Awards 2026",
+    summary:
+      "Grand Theft Auto VI took Game of the Year at The Game Awards 2026 and was the night's biggest winner. Outlets differ slightly on the total, from seven to eight trophies.",
+    body: [
+      "Grand Theft Auto VI won Game of the Year at The Game Awards 2026, held in the week of December 7, according to Video Games Chronicle and Game Informer. Game Informer's winners list was published on December 10.",
+      "Game Informer counts eight wins: Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Performance (Manni L. Perez as Lucia Caminos), Best Action/Adventure Game and the Players' Voice award. Video Games Chronicle's headline also says eight, but its list highlights only seven of those, so treat the exact total as slightly uncertain.",
+      "One category got away: Best Art Direction went to The Legend of Zelda: Ocarina of Time, per VGC's list.",
+      "The awards change nothing about the game itself. A PC version and a GTA VI online mode have still not been announced by Rockstar or Take-Two.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Game Informer: every winner at The Game Awards 2026",
+      url: "https://gameinformer.com/the-game-awards-2026/2026/12/09/every-winner-at-the-game-awards-2026",
+    },
+    related: [
+      { href: "/game", label: "About GTA 6" },
+      { href: "/pc", label: "GTA 6 on PC" },
+      { href: "/online", label: "GTA 6 online" },
+    ],
+  },
+  {
+    slug: "gta-6-december-8-patch-mission-fixes",
+    seoTitle: "GTA 6 December 8 patch: mission and autosave fixes",
+    seoDescription: "Rockstar's December 8 GTA VI update fixes three blocking story missions, autosave reliability and invisible player models on PS5 and Xbox. About 1.8 GB.",
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    title: "GTA 6 December 8 patch fixes three blocking missions and improves autosave",
+    summary:
+      "Rockstar's latest GTA VI update, released December 8 on PS5 and Xbox Series X|S, targets story missions that could block progress, autosave reliability and several visual and softlock bugs. It is about 1.8 GB.",
+    body: [
+      "Rockstar released a new GTA VI update on Tuesday, December 8, 2026 for PS5 and Xbox Series X|S. Pure Xbox and Game Rant both cover the notes; Game Rant gives the version as 930.087.001, though Pure Xbox only implies it from a link, and outlets label it differently. The download is roughly 1.8 GB (Pure Xbox puts the PS5/Xbox figure at about 1.77 GB).",
+      "Mission fixes: Fully Catered no longer appears twice in the mission list or crashes on completion; Power Play no longer blocks photographing objective items or flipping the whiteboard; and in The Cartel Heist, the explosive bags no longer go missing from the van after you die during the mission.",
+      "General fixes, as reported: better autosave reliability, a heat haze graphics issue, player models appearing merged or invisible, a softlock in Joey's Mod Shop, clipping through the map when using the in-game phone, wanted levels not applying correctly, wrong links on Store Page tiles, LOD pop-in, and text issues across supported languages.",
+      "Our first-patch story covered 01.002.002 on November 23. We have not tested whether autosave is now dependable, so keep saving by hand as well.",
+      "Not mentioned in either report: a PC version or an online mode. Neither has been announced.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Pure Xbox: GTA 6 December 8 update, full patch notes",
+      url: "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
