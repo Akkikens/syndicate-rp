@@ -22,6 +22,56 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-pc-port-takedowns-cease-and-desist",
+    seoTitle: "GTA 6 PC: Take-Two targets unofficial ports, no PC release",
+    seoDescription: "Take-Two is reportedly sending cease-and-desist notices to unofficial GTA VI PC port developers. Neither company has announced a PC version.",
+    date: "2026-12-22",
+    dateLabel: "December 22, 2026",
+    title: "Take-Two reportedly sends cease-and-desist notices over unofficial GTA 6 PC ports; no PC version announced",
+    summary:
+      "Reports say two developers left an unofficial PC port project after Take-Two contacted them. Neither Take-Two nor Rockstar has commented, and no official PC version exists.",
+    body: [
+      "Rumor watch: Game Rant (December 20) and Notebookcheck (December 19) report that Take-Two has moved from takedown requests to cease-and-desist notices aimed at developers of unofficial efforts to run GTA VI on PC. Both say two developers of one such project have stepped away.",
+      "The sourcing is thin. The reports rely on social media and Discord posts from people close to the project, and as of publication neither Take-Two nor Rockstar had publicly commented. Treat the notices themselves as unconfirmed.",
+      "What is documented: Dexerto (December 4) quotes a takedown notice from Take-Two's IP enforcement team, dated December 3 and posted on GitHub. The notice refers to activity happening before Take-Two's 'commercial release', which Dexerto reads as a hint that a PC version is planned. That is the outlet's interpretation, not an announcement.",
+      "Where PC stands: Rockstar has announced GTA VI only for PS5 and Xbox Series X|S. A PC version, and any GTA VI online mode, remain unannounced. Our earlier story covers the unconfirmed Q1 2027 report. Unofficial ports are not something we cover or support.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Game Rant",
+      url: "https://gamerant.com/gta-6-pc-port-cease-and-desist-take-two",
+    },
+    related: [
+      { href: "/pc", label: "GTA 6 on PC" },
+      { href: "/gta-v", label: "Play GTA V roleplay on PC now" },
+    ],
+  },
+  {
+    slug: "gta-6-patches-november-30-december-8",
+    seoTitle: "GTA 6 patches Nov 30 and Dec 8: mission and autosave fixes",
+    seoDescription: "Rockstar's GTA VI updates of November 30 and December 8 fix mission softlocks, crashes and autosave problems on PS5 and Xbox Series X|S.",
+    date: "2026-12-22",
+    dateLabel: "December 22, 2026",
+    title: "GTA 6 patches since the first update: mission softlocks, crashes and autosave",
+    summary:
+      "Two more GTA VI updates followed the first patch: November 30 and December 8. Both mostly fix mission-progression bugs; the second adds more autosave work.",
+    body: [
+      "Since our coverage of the first patch on November 23, Rockstar has shipped two more GTA VI updates for PS5 and Xbox Series X|S.",
+      "November 30: Shacknews labels it Title Update 930.087.001 and lists fixes for missions that failed to appear or complete, crashes and black-screen freezes, false autosave warnings, audio problems, stuck weather, GPS errors, wanted-level bugs, vehicles clipping through the ground, and UI problems such as missing map blips.",
+      "December 8: Pure Xbox reports a download of about 1.8 GB on Xbox and says the notes are on Rockstar's support site. Three mission softlocks are named: Fully Catered, Power Play and The Cartel Heist. General fixes include further autosave improvements, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, wanted levels not applying correctly, and LOD pop-in.",
+      "Version labels differ between outlets, so we have not given a version number for the December 8 update. We have not tested whether autosave is fully fixed; keep saving manually. A rumored December 17 patch reported elsewhere is unconfirmed, and we found no official notes for one.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Pure Xbox",
+      url: "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
