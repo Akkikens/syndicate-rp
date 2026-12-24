@@ -22,6 +22,57 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-003-001-december-8-mission-fixes",
+    seoTitle: "GTA 6 patch 1.003.001: mission fixes, autosave",
+    seoDescription: "Rockstar's December 8 GTA VI patch 1.003.001 fixes three stuck story missions and improves autosave on PS5 and Xbox Series X|S.",
+    date: "2026-12-24",
+    dateLabel: "December 24, 2026",
+    title: "GTA 6 patch 1.003.001 (Dec 8) unsticks three story missions and tweaks autosave",
+    summary:
+      "Rockstar's latest GTA VI update, released December 8, targets mission blockers in chapters three and four, autosave reliability, a heat haze glitch and distant pop-in. It adds no new content.",
+    body: [
+      "Rockstar's most recent GTA VI patch we could find, released on December 8, 2026, is version 1.003.001 on PS5 (1.0.3.1 on Xbox), per Digital Trends. Digital Trends puts the download at about 612 MB on PS5 and 1.77 GB on Xbox Series X|S. Game Rant lists a different build label, 930.087.001, and about 1.8 GB, so version labels differ between outlets.",
+      "The headline fixes are mission progression bugs. Game Rant says Fully Catered no longer shows up twice in the mission list or crashes on completion, Power Play lets players photograph objective items and use the whiteboard again, and The Cartel Heist no longer loses its explosive bags after a death.",
+      "Smaller fixes reported by both outlets: autosave reliability is described as improved, a heat haze visual glitch is fixed, level-of-detail pop-in on distant objects is reduced, and text problems across supported languages are cleaned up. Game Rant also lists fixes for merged or invisible player models, a player stuck in Joey's Mod Shop, clipping through the map while using the phone, wanted levels not applying correctly, and wrong links on Store Page tiles.",
+      "What it doesn't do: autosave is called improved, not fully fixed, and Game Rant notes some story soft-locks remain, mostly with workarounds. Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://www.digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs/",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-patch-1-003-000-november-30-116-fixes",
+    seoTitle: "GTA 6 patch 1.003.000: 116 fixes, crashes, missions",
+    seoDescription: "Rockstar's November 30 GTA VI patch 1.003.000 lists roughly 116 fixes for stuck missions, crashes, audio, weather and wanted levels on PS5 and Xbox.",
+    date: "2026-12-24",
+    dateLabel: "December 24, 2026",
+    title: "GTA 6 patch 1.003.000 (Nov 30) lists about 116 fixes, mostly progression and crashes",
+    summary:
+      "Rockstar's November 30 update, the second post-launch patch after November 23's, is a large bug-fix release for PS5 and Xbox Series X|S with no new content, per Kotaku.",
+    body: [
+      "We missed covering this at the time. On November 30, 2026 Rockstar shipped GTA VI version 1.003.000, according to Kotaku. Kotaku's count of the published notes is about 116 fixes across ten categories. It lists the download as about 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S.",
+      "Per Kotaku, the notes cover progress-blocking issues across all chapters, including story and optional missions that could get stuck or unavailable, and a Chapter 3 bug that stopped switching between Jason and Lucia after the mission Missing Tourists.",
+      "Also listed: a large number of crash fixes (the notes don't say which), missing or out-of-sync audio, several black screens, weather progression, Chapter 2 time of day, GPS, warping and clipping, wanted-level, police and store problems.",
+      "Outlets differ on how they number the patches, so we refer to them by date. A follow-up patch arrived on December 8.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Kotaku",
+      url: "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
