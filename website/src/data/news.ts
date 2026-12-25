@@ -22,6 +22,58 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-003-001-december-8",
+    seoTitle: "GTA 6 patch 1.003.001 (Dec 8): mission and autosave fixes",
+    seoDescription: "Rockstar's Dec 8 GTA VI patch 1.003.001 fixes blocked missions, autosave, heat haze and LOD pop-in on PS5 and Xbox Series X|S.",
+    date: "2026-12-25",
+    dateLabel: "December 25, 2026",
+    title: "GTA 6 patch 1.003.001 (December 8) fixes three blocked missions and autosave",
+    summary:
+      "Rockstar's third major GTA VI patch, released December 8 on PS5 and Xbox Series X|S, targets mission blockers, autosave, a heat haze glitch and distant pop-in. It adds no new content. We found no newer patch as of December 25.",
+    body: [
+      "We are catching up on this one: Rockstar released GTA VI update 1.003.001 on December 8, 2026, and our last patch story covered the November 23 update. Digital Trends calls it the third major patch. It is version 1.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S.",
+      "Digital Trends lists these fixes: main missions in chapters three and four that failed to progress, named as Fully Catered, Power Play and The Cartel Heist; autosave reliability; a heat haze graphics glitch; level-of-detail pop-in on distant scenery; and text problems across supported languages. T-Break's patch tracker adds that Fully Catered could appear twice and crash on completion, and lists a fix for player models appearing merged or invisible.",
+      "Size, per Digital Trends: about 612 MB on PS5 and about 1.77 GB on Xbox. Other outlets give slightly different figures, so check the number on your console.",
+      "Not confirmed by Rockstar: T-Break notes that outlets disagree on whether the stash-bag money duplication is gone, with some saying it is fixed and GameRant saying it still works. Treat that as unresolved.",
+      "Still not announced: a PC version and a GTA VI online mode. Searching on December 25 we found no newer patch than 1.003.001.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-patch-1-003-000-over-100-fixes",
+    seoTitle: "GTA 6 patch 1.003.000: 100+ story and progression fixes",
+    seoDescription: "Rockstar's GTA VI patch 1.003.000 fixes more than 100 bugs, mostly mission blockers, on PS5 and Xbox Series X|S. No new gameplay content.",
+    date: "2026-12-25",
+    dateLabel: "December 25, 2026",
+    title: "GTA 6 patch 1.003.000 fixes more than 100 bugs, mostly story blockers",
+    summary:
+      "Rockstar's second post-launch GTA VI update, reported around November 30 to December 1, fixes more than 100 bugs, mostly mission and progression blockers. It adds no new gameplay content.",
+    body: [
+      "Between our November 23 patch story and the December 8 update, Rockstar shipped GTA VI 1.003.000 (1.0.3.0 on Xbox). PC Games dates its report December 1, and T-Break's tracker lists the release as November 30.",
+      "PC Games says it fixes more than 100 bugs, mostly story and progression problems. Examples it gives: the Catering Truck mission appearing twice and blocking progress, with a restart now resolving it; switching between Lucia and Jason being blocked after Missing Tourists; the It's a Date mission marker vanishing from the map; time of day freezing in Chapter 2; and players dying or being unable to switch characters.",
+      "Smaller fixes it lists include a phone bug that left the camera stuck in first-person view, invisible weapons, NPCs that revived after being killed, floating fish, stuck weather, and police and NPC behavior. It also mentions fixed graphical glitches such as flickering shadows.",
+      "Size and rollout, per PC Games: roughly 1.18 to 2.34 GB depending on platform, with a staged rollout on PS5 to reduce server load. The update adds no new gameplay content. Some outlets report the fix count as 117; we have not confirmed the exact number.",
+    ],
+    tag: "Official",
+    source: {
+      label: "PC Games (Germany)",
+      url: "https://www.pcgames.de/GTA-6-Spiel-55239/News/New-update-with-over-100-bug-fixes-1561524/",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
