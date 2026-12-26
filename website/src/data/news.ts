@@ -22,6 +22,84 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-alinea-60-million-estimate",
+    seoTitle: "GTA 6 60 million copies? A third-party estimate",
+    seoDescription: "Alinea Analytics estimates GTA VI sold about 60 million copies in three weeks, per Polygon. It is not a Take-Two figure and is unverified.",
+    date: "2026-12-26",
+    dateLabel: "December 26, 2026",
+    title: "GTA 6 sales: a third-party firm estimates about 60 million copies in three weeks",
+    summary:
+      "Alinea Analytics puts GTA VI at roughly 60 million copies after three weeks, as relayed by Polygon. It is an outside estimate, not a Rockstar or Take-Two disclosure.",
+    body: [
+      "A Yahoo Finance article dated December 10, 2026 relays Polygon's report that research firm Alinea Analytics estimates GTA VI sold about 60 million copies across its first three weeks.",
+      "This is not an official number. The report stresses it is an independent estimate rather than a sales disclosure from Rockstar or Take-Two, and it says the claim that this would put the game just outside the all-time top ten needs independent checking.",
+      "The same piece cites an earlier Alinea opening-weekend breakdown of about 44.9 million copies: roughly 33.7 million on PS5 and 11.2 million on Xbox Series. It doesn't say when Alinea published either figure, and the platform split is also an estimate.",
+      "What is official: Take-Two's estimate of about $3.79 billion in day-one retail sales, covered in our launch story. Take-Two hasn't published a unit total for the weeks since launch that we could find.",
+    ],
+    tag: "Business",
+    source: {
+      label: "Yahoo Finance (relaying Polygon)",
+      url: "https://finance.yahoo.com/media-advertising/articles/third-party-estimate-puts-gta-191949740.html",
+    },
+    related: [
+      { href: "/release-date", label: "GTA 6 release date & launch" },
+      { href: "/pre-order", label: "Price & editions" },
+    ],
+  },
+  {
+    slug: "gta-6-patch-01-003-001-december-8",
+    seoTitle: "GTA 6 patch 1.003.001 (Dec 8): mission and autosave fixes",
+    seoDescription: "GTA VI update 1.003.001 on Dec 8 unblocks three missions and tweaks autosave on PS5 and Xbox. About 600 MB on PS5. Some fixes are disputed.",
+    date: "2026-12-26",
+    dateLabel: "December 26, 2026",
+    title: "GTA 6 patch 1.003.001 (December 8) unblocks three missions and improves autosave",
+    summary:
+      "A small December 8 update fixes mission blockers, autosave and some graphics and character-model bugs on PS5 and Xbox Series X|S. Outlets disagree on whether it removed the stash-bag money glitch.",
+    body: [
+      "GTA VI version 1.003.001 (1.0.3.1 on Xbox) arrived on December 8, 2026, according to T-break's patch tracker. It is a bug-fix build with no new content, and about 600 MB on PS5 per Push Square as cited there. Digital Trends is cited for 612 MB on PS5 and 1.77 GB on Xbox.",
+      "Fixes in the notes, as summarized: mission blockers in Fully Catered, Power Play and The Cartel Heist; improved autosave; a heat haze graphics issue and level-of-detail pop-in; merged or invisible player models; getting stuck in Joey's Mod Shop or clipping through the map while using the phone; wanted levels not applying correctly; and wrong store-page tile links and in-game text in some languages.",
+      "Disputed: Insider Gaming and Vice say the stash-bag money duplication no longer works, while GameRant says it still does. None of this is in Rockstar's notes, so treat it as player and outlet observation.",
+      "Per the same tracker, Rockstar hasn't acknowledged reports of PS5 blurriness or pixelation, and it hasn't said whether phone calls missed before the November 23 patch will trigger on existing saves. The tracker says Rockstar's own Launch Updates page still showed the November 23 entry when checked, so notes for this patch appear to live on the Support page for title update 930.087.001. We couldn't open Rockstar's page ourselves.",
+      "Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "T-break: GTA 6 update and patch history",
+      url: "https://tbreak.com/gta-6-update/",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-update-1-003-000-november-30",
+    seoTitle: "GTA 6 update 1.003.000 (Nov 30): 100+ fixes",
+    seoDescription: "GTA VI update 1.003.000 on Nov 30 fixes mission blockers, crashes, weather, audio and an Xbox frame rate bug after resuming.",
+    date: "2026-12-26",
+    dateLabel: "December 26, 2026",
+    title: "GTA 6 update 1.003.000 (November 30) is the biggest patch so far",
+    summary:
+      "Rockstar's November 30 update covers mission blockers, crashes, black screens, audio, weather and an Xbox frame rate bug after resuming, per Respec. We missed it in our earlier patch story.",
+    body: [
+      "Our November 23 story covered the first patch. The next one, version 1.003.000, rolled out on November 30, 2026, per Respec via OpenCritic, staged over the day. Other outlets report 117 entries, but we only opened one account of the notes.",
+      "Progress and missions: blockers across all chapters, stuck optional missions, a duplicated catering-truck mission that a restart now clears, a Chapter 3 character-switching bug, a missing map blip and a Chapter 2 time-of-day freeze.",
+      "Stability: stuck black screens, many crashes, missing or out-of-sync audio, wrong autosave warnings, weather that stalled or changed too fast, and incorrect frame rate on Xbox Series X|S after resuming the game.",
+      "Everything else, in brief: partner and NPC behavior, police and wanted-level errors, stores staying closed after robberies, vehicle bugs, graphics (textures, shadows, anti-aliasing, pop-in), phone and UI issues, GPS errors, and Ultimate Edition content missing from stores.",
+      "The page lists no download size. A follow-up patch, 1.003.001, arrived December 8; see our separate story.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Respec via OpenCritic",
+      url: "https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
