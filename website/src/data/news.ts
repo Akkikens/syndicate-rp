@@ -22,6 +22,34 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-roundup-nov-30-and-dec-8",
+    seoTitle: "GTA 6 patches since launch: Nov 30 and Dec 8 fixes",
+    seoDescription: "Rockstar has shipped two GTA VI updates since our last patch story: Nov 30 (story blockers, weather) and Dec 8 (three missions, autosave). No new content.",
+    date: "2026-12-27",
+    dateLabel: "December 27, 2026",
+    title: "GTA 6 patches since launch: what the November 30 and December 8 updates fixed",
+    summary:
+      "Rockstar has released two more GTA VI updates since the first patch: one on November 30 aimed at story blockers and weather, and one on December 8 for three missions and autosave. Both are fix-only. As of December 24, no newer patch had been reported.",
+    body: [
+      "This is a catch-up on two patches we hadn't covered. Both ran on PS5 and Xbox Series X|S, and both were maintenance releases, with no new missions, modes or vehicles.",
+      "November 30: per Magica's write-up, this was the second post-launch update, listed as 01.003.000 on PS5 and 1.0.3.0 on Xbox. It focused on story blockers: missions that failed to appear, stuck optional missions, no way to switch between Jason and Lucia after the Chapter 3 mission Missing Tourists, and a vanished map marker. It also covered stuck weather, a stopped in-game clock, crashes, black screens, audio problems and false autosave warnings. Players hit by the duplicated catering mission had to install the patch and fully restart the game. Download sizes vary by outlet and platform.",
+      "December 8: Beebom and Digital Trends report this third update as 01.003.001 on PS5 and 1.0.3.1 on Xbox. It fixes Fully Catered (which appeared twice and could crash on completion), Power Play (photographing objectives and the whiteboard) and The Cartel Heist (explosive bags lost from the van after a death). It also improves autosave reliability and addresses heat haze, distant pop-in, wrongly set wanted levels, and text problems in several languages. The two outlets give slightly different PS5 download sizes, roughly 612 to 643 MB, and about 1.77 GB on Xbox.",
+      "Version numbers differ between outlets, so check the number shown on your own console.",
+      "What's next: TechJuice noted on December 19 that the gap since the December 8 patch was the longest yet, and The Click said on December 24 that no further patch had been announced or released. Any talk of a specific next update is a guess, not a Rockstar statement.",
+      "Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Beebom: December 8 update",
+      url: "https://beebom.com/gta-6-december-8-update-930-087-001-released/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
