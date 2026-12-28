@@ -22,6 +22,53 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-reduce-vignetting-option-datamine",
+    date: "2026-12-28",
+    dateLabel: "December 28, 2026",
+    title: "Rumor Watch: dataminer finds a hidden \"Reduce Vignetting\" option in GTA 6",
+    summary:
+      "Dataminer Tex2 says a Reduce Vignetting setting is already in GTA VI's files but hidden from the menu. Rockstar hasn't announced it or said when players could use it.",
+    body: [
+      "This is unconfirmed. On December 26, 2026, longtime dataminer Tex2 reported that a setting called \"Reduce Vignetting\" now exists in GTA VI's files, according to Vice.",
+      "As described, the option would lessen the darkened-edge camera filter rather than remove it. It is not visible in the settings menu today. Tex2's claim, as relayed by Vice, is that Rockstar could switch it on from its servers, so players can't enable it themselves yet.",
+      "Rockstar has not announced the setting or given any date for it. Until it appears in the menu or in official patch notes, treat it as a datamined possibility, not a promised feature.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Vice",
+      url: "https://vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-patches-1-003-000-and-1-003-001",
+    date: "2026-12-28",
+    dateLabel: "December 28, 2026",
+    title: "GTA 6 patches since launch: 117 fixes on Nov 30, mission fixes on Dec 8",
+    summary:
+      "Two more GTA VI updates have shipped since the first patch: version 1.003.000 on November 30 and 1.003.001 on December 8. Some players also say visuals got worse; Rockstar hasn't commented.",
+    body: [
+      "Since the first patch we covered on November 23, Digital Trends reports two further updates for PS5 and Xbox Series X|S.",
+      "November 30: Title Update 930.087.001, listed as 1.003.000 on PS5 and 1.0.3.0 on Xbox. Digital Trends counts 117 fixes, covering crashes, stuck weather, autosave and mission progression, plus a first-person view that stuck after using the phone and wrong frame rate on Xbox Series X|S after resuming. It puts the download at roughly 1.18 GB on PS5 and 2.34 GB on Xbox.",
+      "December 8: version 1.003.001 (1.0.3.1 on Xbox), roughly 612 MB on PS5 and 1.77 GB on Xbox per the same outlet. It fixes story missions that wouldn't advance in chapters three and four, including a mission that appeared twice, and also covers autosave reliability, a heat haze glitch, level-of-detail pop-in and text errors in several languages.",
+      "Unconfirmed: after the November 30 update, players posted side-by-side comparisons claiming softer textures, shorter draw distance, more pop-in and fewer NPCs. Digital Trends says Rockstar has not commented, and its author's guess that resolution or upscaling was cut is speculation. Numbering of these patches varies between outlets.",
+      "Still not announced: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://www.digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs/",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
