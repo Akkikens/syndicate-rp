@@ -22,6 +22,59 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-title-update-december-8-mission-fixes",
+    seoTitle: "GTA 6 December 8 update: mission and model fixes",
+    seoDescription: "Rockstar's December 8 GTA VI update fixes three blocked story missions, merged player models and wanted levels on PS5 and Xbox Series X|S.",
+    date: "2026-12-29",
+    dateLabel: "December 29, 2026",
+    title: "GTA 6 December 8 update fixes blocked missions and merged player models",
+    summary:
+      "Rockstar added a December 8 entry to its GTA VI update notes for PS5 and Xbox Series X|S. It targets three blocked story missions, merged or invisible player models and wanted-level bugs. We are adding it here because our last patch story was November 23.",
+    body: [
+      "Rockstar's support page for GTA VI now has a second dated entry, December 8, 2026, under the same heading as the November 30 notes. Windows Forum, which says it checked Rockstar's support page, reports that the entry was added there. Console build labels are not published by Rockstar; third parties give 01.003.001 on PS5 and 1.0.3.1 on Xbox.",
+      "The headline fix is mission progression. Playday reports fixes for the mission Fully Catered appearing twice in the list and crashing on completion, for players being unable to photograph objectives or flip the whiteboard in Power Play, and for explosive bags missing from the van in The Cartel Heist after a death.",
+      "Smaller fixes listed in the coverage: merged or invisible player models, heat haze graphics, LOD pop-in, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, wanted levels not applying correctly, broken links on Store Page tiles, autosave issues and in-game text in some languages.",
+      "Size, as reported by third parties and not by Rockstar: about 612 MB on PS5 and roughly 1.7 GB on Xbox Series X|S. Playday also says the infinite money glitch appears to be fixed even though the notes do not mention it. That is an observation, not a Rockstar statement, so treat it as unconfirmed.",
+      "Still not announced: a PC version and a GTA VI online mode. We found no newer update than December 8 as of today.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Playday: new GTA 6 title update fixes multiple mission progression bugs",
+      url: "https://playday.one/2026/12/08/new-gta-6-title-update-fixes-multiple-mission-progression-bugs/",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-title-update-november-30-120-fixes",
+    seoTitle: "GTA 6 November 30 update: around 120 fixes",
+    seoDescription: "Rockstar's November 30 GTA VI title update fixes around 120 bugs on PS5 and Xbox Series X|S, many of them visual, plus mission blockers and crashes.",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    title: "GTA 6 November 30 update fixes around 120 bugs, many of them visual",
+    summary:
+      "Rockstar's second GTA VI update, titled Title Update 930.087.001, covers about 120 fixes on PS5 and Xbox Series X|S: mission blockers, crashes, weather, audio and a large batch of graphics issues. We are adding it late, after our November 23 patch story.",
+    body: [
+      "Video Games Chronicle reported on November 30, 2026 that Rockstar had released a new GTA VI update on PS5 and Xbox Series X|S, with notes covering around 120 bugs and other issues. Shacknews lists it as Title Update 930.087.001. VGC puts the download at just over 1 GB.",
+      "Story fixes: missions that did not appear, got stuck or could not be completed, including a duplicated Catering Truck mission and a Chapter 3 character-switch problem. Stability: crashes, black-screen stalls and missing or out-of-sync audio. Weather that stuck or changed too quickly and time of day not progressing in Chapter 2 are also listed.",
+      "A large share is visual: textures, reflections, occlusion, anti-aliasing, shadow flicker, vehicle LOD pop-in, grass and water popping in, blurry road textures and HDR behavior. On Xbox Series X|S the notes include an incorrect frame rate after resuming, which VGC links to changing the refresh rate before a Quick Resume.",
+      "Other areas covered: GPS and phone problems, NPC and vehicle glitches, partner AI, wanted levels and stores. VGC's article does not mention PC or any online mode, and neither has been announced.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Video Games Chronicle",
+      url: "https://videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
