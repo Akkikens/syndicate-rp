@@ -22,6 +22,76 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "acep-asks-rockstar-remove-gta-6-hospital-violence",
+    date: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    title: "Emergency physicians ask Rockstar to remove hospital violence from GTA VI",
+    summary:
+      "The American College of Emergency Physicians has asked Rockstar to drop GTA VI missions involving violence in hospitals or against healthcare workers. Rockstar hasn't publicly responded, per the one report we opened.",
+    body: [
+      "Tech4Gamers reported on December 28, 2026 that the American College of Emergency Physicians (ACEP), through its president Dr. Ryan A. Stanton, has written to Rockstar's Sam Houser about GTA VI.",
+      "The group makes three requests: remove missions that feature violence against healthcare workers or take place in hospitals in Vice City, treat hospitals as protected zones in the game, and publicly acknowledge the issue. ACEP frames it as a matter of corporate responsibility, noting the daily pressure emergency workers already face.",
+      "Rockstar has not commented, according to the report, and nothing in the game has changed. We could only open one outlet's account of the letter, so check ACEP's own statement for exact wording and the letter's date.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Tech4Gamers",
+      url: "https://tech4gamers.com/doctors-urge-to-cut-hospital-violence-gta-6/",
+    },
+    related: [
+      { href: "/faq", label: "GTA 6 FAQ" },
+      { href: "/game", label: "About GTA 6" },
+    ],
+  },
+  {
+    slug: "gta-6-update-01-003-001-december-8",
+    date: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    title: "GTA VI's December 8 update targets story blockers and autosaves",
+    summary:
+      "Rockstar's third post-launch update, 1.003.001 on PS5, fixes mission-blocking bugs in chapters three and four, improves autosave reliability and cleans up some visual and text issues.",
+    body: [
+      "Digital Trends reports that Rockstar released another GTA VI update on December 8, 2026, for PS5 and Xbox Series X|S. It is version 1.003.001 on PS5 and 1.0.3.1 on Xbox.",
+      "Fixes listed: bugs that stopped main missions from advancing or finishing, mainly in chapters three and four (one example was a mission appearing twice on Fully Catered); better autosave reliability; a heat-haze graphics glitch; level-of-detail pop-in on distant scenery; and text problems across supported languages.",
+      "Download size is reported as about 612 MB on PS5 and 1.77 GB on Xbox.",
+      "Not covered here: a PC version and a GTA VI online mode remain unannounced.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-title-update-930-087-001-november-30",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    title: "GTA VI's big November 30 update: Title Update 930.087.001",
+    summary:
+      "Rockstar's second post-launch update is a broad bug-fix pass covering missions, crashes, weather, graphics and AI on PS5 and Xbox Series X|S.",
+    body: [
+      "Shacknews published the notes for GTA VI Title Update 930.087.001 on November 30, 2026, covering PS5 and Xbox Series X|S. It did not list a download size.",
+      "Progression: many story, optional and mission-blocking problems, including missions not appearing, a duplicated Catering Truck mission, and characters that couldn't swap after the Missing Tourists mission.",
+      "Stability: numerous crash and black-screen fixes, audio sync problems, and an Xbox Series X|S framerate issue after resuming the game.",
+      "World and systems: weather and time-of-day progression, GPS errors, phone and camera bugs, shop and clothing problems, and the wanted-level system. It also addresses character animation, weapon handling, NPC pathing and spawning, police behavior, vehicle clipping, and graphics items such as shadows, reflections, textures and pop-in.",
+      "Outlets label this patch with different version strings, so check the number shown in your console's update screen.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Shacknews",
+      url: "https://www.shacknews.com/article/151506",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/xbox", label: "GTA 6 on Xbox" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
