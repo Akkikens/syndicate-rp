@@ -22,6 +22,33 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-003-001-december-8",
+    seoTitle: "GTA 6 patch 1.003.001: mission fixes, autosave (Dec 8)",
+    seoDescription: "Rockstar's December 8 GTA VI patch, 1.003.001, fixes blocked story missions, autosave and graphics glitches on PS5 and Xbox. Weather and outfits still reported.",
+    date: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    title: "GTA 6 patch 1.003.001 fixes blocked story missions and autosave; some bugs remain",
+    summary:
+      "Rockstar's third GTA VI update, released December 8, targets story missions that could not be finished, autosave reliability and a few graphics glitches. Players still report weather and Ultimate Edition outfit problems.",
+    body: [
+      "Rockstar released a new GTA VI update on December 8, 2026 for PS5 and Xbox Series X|S. It is version 1.003.001 on PS5 and 1.0.3.1 on Xbox, and Digital Trends and Sortiraparis both describe it as the third update since launch. Digital Trends says the full notes are on Rockstar's support site.",
+      "Per Digital Trends, it unblocks missions in chapters three and four: Fully Catered, Power Play and The Cartel Heist. Sortiraparis adds detail: Fully Catered no longer appears twice or crashes on completion, Power Play lets you photograph the requested items and return the whiteboard, and explosive bags no longer vanish from the van in The Cartel Heist if you die.",
+      "Other fixes reported: autosave reliability, a heat haze glitch on the horizon, distant scenery popping in, wanted levels not always applying, text errors in several languages, and getting stuck in Joey's garage. Digital Trends puts the download at about 612 MB on PS5 and 1.77 GB on Xbox; Sortiraparis gives only a broad range, so sizes may vary.",
+      "What players still report, per Sortiraparis: some see constant sunny weather for long stretches, which an earlier late-November update was meant to address, and Ultimate Edition outfits still do not appear. The article says Rockstar has not announced a fix date for either, and the patch is not reported to mention weather.",
+      "Our autosave guide still advises saving by hand; we have not tested whether the fix works. Still not announced by Rockstar or Take-Two: a PC version and a GTA VI online mode.",
+    ],
+    tag: "Official",
+    source: {
+      label: "Digital Trends",
+      url: "https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs",
+    },
+    related: [
+      { href: "/guides", label: "GTA 6 guides" },
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
