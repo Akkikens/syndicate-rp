@@ -22,6 +22,58 @@ export type NewsItem = {
 // Newest first. Add new items to the top as the story develops.
 export const news: NewsItem[] = [
   {
+    slug: "gta-6-patch-1-004-rumor-no-january-update-announced",
+    seoTitle: "GTA 6 patch 1.004 and January update: unconfirmed",
+    seoDescription: "Talk of a GTA VI patch 1.004 or a January story expansion has no Rockstar announcement behind it. The latest confirmed update is December 8.",
+    date: "2027-01-01",
+    dateLabel: "January 1, 2027",
+    title: "GTA 6 patch 1.004 talk: no January update announced by Rockstar",
+    summary:
+      "Online chatter mentions a GTA VI patch called 1.004 and a possible January release. Rockstar has announced neither. The latest update confirmed on its support site is from December 8.",
+    body: [
+      "Unconfirmed: as of Rockstar's last visible posts, there is no announced date or version for the next GTA VI update. This is a Rumor Watch item, not news of a release.",
+      "What is confirmed: a Turkiye Today explainer dated December 29, 2026 says the most recent update listed on Rockstar's support site is a December 8 title update for PS5 and Xbox Series X|S. The article does not spell out the version number in its text, so we are not stating one here.",
+      "What is not confirmed: the same piece says online discussion mentions a patch called 1.004 and a possible January release, but that Rockstar had not announced it on its support pages or Newswire at the time. Treat the name and the timing as rumor.",
+      "A separate viral claim says five new story chapters are coming in January 2027. We could not open a page that establishes this, and we found no Rockstar or Take-Two announcement of story DLC or an expansion. We are not treating it as real.",
+      "Still not announced: a PC version and a GTA VI online mode. We will add a new item if Rockstar publishes patch notes.",
+    ],
+    tag: "Rumor Watch",
+    source: {
+      label: "Turkiye Today",
+      url: "https://www.turkiyetoday.com/lifestyle/is-a-new-gta-vi-update-coming-what-rockstar-games-has-confirmed-so-far-3235471",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
+    slug: "gta-6-update-01-003-000-fixes-mission-blockers",
+    seoTitle: "GTA 6 update 01.003.000: mission blockers fixed",
+    seoDescription: "GTA VI update 01.003.000 (1.0.3.0 on Xbox) fixes mission blockers, weather, police and shadow bugs on PS5 and Xbox Series X|S.",
+    date: "2027-01-01",
+    dateLabel: "January 1, 2027",
+    title: "GTA 6 update 01.003.000 fixes mission blockers, weather and odd NPC bugs",
+    summary:
+      "A second post-launch update, 01.003.000 on PS5 and 1.0.3.0 on Xbox, targets progression blockers and a long list of smaller bugs. PC is not mentioned.",
+    body: [
+      "Since our first-patch story on November 23, PC Games (pcgames.de, article dated December 1, 2026) reports a second update: 01.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S. The article gives no exact release date, only that it followed the first patch.",
+      "Progression fixes: a mission that could show up twice and block progress, a Lucia and Jason switch that could be blocked after a mission, a missing mission marker, and time of day freezing in Chapter 2.",
+      "Smaller fixes: a phone that left the camera stuck in first person, invisible weapons, dead NPCs coming back to life, and fish floating above water. It also lists fixes for weather that stopped changing, odd police and NPC behavior, and flickering shadows.",
+      "Size: the article gives a range of about 1.18 to 2.34 GB depending on platform, and says the PS5 rollout is staged to ease server load, so it may not appear for everyone at once.",
+      "Still not announced: a PC version and a GTA VI online mode. The article does not mention PC.",
+    ],
+    tag: "Official",
+    source: {
+      label: "PC Games",
+      url: "https://www.pcgames.de/GTA-6-Spiel-55239/News/New-update-with-over-100-bug-fixes-1561524/about:blank",
+    },
+    related: [
+      { href: "/ps5", label: "GTA 6 on PS5" },
+      { href: "/faq", label: "GTA 6 FAQ" },
+    ],
+  },
+  {
     slug: "gta-6-first-patch-01-002-002",
     seoTitle: "GTA 6 first patch 01.002.002: autosave, crash fixes",
     seoDescription: "Rockstar's first GTA VI patch, 01.002.002, fixes crashes and autosave on PS5 and Xbox Series X|S. Roughly 604 MB on PS5, per a dataminer.",
