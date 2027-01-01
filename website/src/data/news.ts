@@ -66,7 +66,7 @@ export const news: NewsItem[] = [
     tag: "Official",
     source: {
       label: "PC Games",
-      url: "https://www.pcgames.de/GTA-6-Spiel-55239/News/New-update-with-over-100-bug-fixes-1561524",
+      url: "https://www.pcgames.de/GTA-6-Spiel-55239/News/New-update-with-over-100-bug-fixes-1561524/about:blank",
     },
     related: [
       { href: "/ps5", label: "GTA 6 on PS5" },
